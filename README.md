@@ -30,13 +30,13 @@ Classifies each request using the whole conversation, then acts. It never asks y
 | Class | Used for | Goes to |
 |---|---|---|
 | quick | one-liners, lookups, small standalone Q&A | answered directly, no delegation |
-| biz | analysis, plans, spreadsheets, meeting prep, summaries | Sonnet High; Opus High for hard analysis |
-| write | prose for people: copy, essays, editing, routine emails | Gemini |
+| biz | analysis, plans, spreadsheets, meeting prep, summaries | Sonnet; Opus High for hard analysis |
+| write | prose for people: copy, essays, editing, routine emails | Sonnet for routine writing; Opus for published pieces |
 | create | fiction, naming, concepts, campaigns, ideation | Opus High |
 | deck | slide decks | Opus High (drafts: Sonnet High) |
-| code | build, fix, refactor, review code | Sonnet High for bounded work, Opus High for hard work, plan-then-implement chain for big projects |
-| multimodal | image, audio, video, PDF input | Gemini |
-| review overlay | "council of N", "adversarial review", "red team", "critique this" | several reviewers from other vendors, then a synthesis |
+| code | build, fix, refactor, review code | Sonnet for bounded work, Opus High for hard work, plan-then-implement chain for big projects; GPT Astra reviews code, joined by Gemini Neon for sensitive changes |
+| multimodal | audio and video input | Gemini Neon |
+| review overlay | "council", "council of five", "adversarial review", "red team" | three reviewers (Contrarian, Gap Finder, First Principles), or five with Executor and Outsider, then a synthesis |
 
 Prose routes also get a `humanize` pass before the result is returned.
 
@@ -60,7 +60,7 @@ Start a request with a prefix to force the route. The prefix is stripped before 
 
 If a route's provider isn't reachable, `route` uses the nearest Claude model and tells you which route it substituted.
 
-- It also needs access to the model IDs it names: `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5`, `gpt-6.1-sol`, `gpt-6-astra`, `gemini-4-argon-high`, and a few others.
+- It also needs access to the model IDs it names: `claude-opus-5-6`, `claude-sonnet-5-6`, `gpt-6.3-astra`, `gpt-6.2-sol`, `gemini-4-neon`, `gemini-4-carbon`, and a few stand-ins.
 - The `route` skill is the one that names specific model IDs and providers (`claudeAgent`, `codex`, `antigravity`). They match the author's setup. Edit `skills/route/SKILL.md` to match the providers and models you have.
 
 ## humanize
