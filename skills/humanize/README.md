@@ -6,6 +6,7 @@ Revises AI-drafted prose so it reads less formulaic. It looks for specific patte
 
 - **Fiction and essays.** Narrative craft: stated morals, tidy plots, morally simple protagonists, linear structure, flat escalation, and model-specific tics.
 - **Business prose.** LinkedIn posts, emails, executive updates, marketing, sales, and product copy, plus blog posts and slide-deck text. Rules cover contrast frames, reflex triads, generic openers and closers, engagement bait and hashtag walls (LinkedIn only), staged reveals, buzzword stacks, uniform rhythm, intensifier padding, and lesson lists. A buried ask in an email or executive update is flagged, not reordered.
+- **All non-fiction.** Em-dashes and mid-sentence colons, inflated words ("serves as", "pivotal"), and sentences that describe a feeling instead of a fact.
 
 ## How to invoke
 

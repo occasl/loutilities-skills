@@ -37,7 +37,7 @@ Revise prose so it reads less formulaic. Narrative findings come from StoryScope
 
 ## Non-fiction prose
 
-For essays, copy, and posts, use only these rows: over-explained conclusions, samey structure, and model tics. Skip plot, moral-ambiguity, and dream rows. Also cut generic openers and closers that restate the point. For business formats, also apply "Business prose" below.
+For essays, copy, and posts, use only these rows: over-explained conclusions, samey structure, and model tics. Skip plot, moral-ambiguity, and dream rows. Also cut generic openers and closers that restate the point. Also apply rules 12 to 14 under "Business prose" below. For business formats, apply all of "Business prose".
 
 ## Business prose
 
@@ -56,6 +56,9 @@ The skill picks these rules from the text type; there is no mode to set. Each is
 | 9 | Intensifier padding | truly, incredibly, very, "I genuinely believe". Cut. | Before: I genuinely believe this is a very important change. After: This is an important change. |
 | 10 | Buried ask | The request or decision sits late, after context. Flag only; do not reorder. Note the ask and where it sits in the change list. | Flag: Ask ("please approve by Friday") is in paragraph 4 of 5; not moved. |
 | 11 | Lesson list | "Here's what I learned:" followed by morals (LinkedIn story posts). Apply the "Themes explained outright" guidance above: keep specifics, cut restated morals. | Before: The handoff slipped twice. Here's what I learned: communication is key. After: The handoff slipped twice. |
+| 12 | Dash and colon connectors | Em-dashes anywhere, and colons joining two halves of a sentence. Use a period or comma, or reword. Keep colons before a list, example, or quote. | Before: The form is shorter — it has two fields. After: The form is shorter. It has two fields. |
+| 13 | Inflated words | "serves as", "stands as", "boasts" become "is" or "has". Replace or cut pivotal, crucial, delve, underscore, showcase, testament to. | Before: The queue serves as a pivotal hub for requests. After: The queue is where requests go. |
+| 14 | Feeling instead of fact | A sentence that says how something feels, or that would fit any other product. State what it does using facts in the draft; otherwise cut or flag it. | Before: Handoffs that just work. (Draft elsewhere: "handoffs go into one shared queue".) After: Handoffs go into one shared queue. |
 
 ## Rules
 
